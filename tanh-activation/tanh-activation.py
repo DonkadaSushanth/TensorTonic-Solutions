@@ -6,6 +6,4 @@ def tanh(x: list) -> np.ndarray:
     """
     # Write code here
     arr = np.asarray(x, dtype = float)
-    e_pos = np.exp(np.asarray(arr))
-    e_neg = np.exp(np.asarray(-arr))
-    return (e_pos-e_neg)/(e_pos+e_neg)
+    return np.tanh(x)
